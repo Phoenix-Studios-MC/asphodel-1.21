@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "asphodel:block/willow_branch"
+    },
+    "facing=south": {
+      "model": "asphodel:block/willow_branch",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "asphodel:block/willow_branch",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "asphodel:block/willow_branch",
+      "y": 270
+    }
+  }
+}

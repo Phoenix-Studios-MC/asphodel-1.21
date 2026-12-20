@@ -1,7 +1,10 @@
 {
-  "itemGroup.asphodel": "Example Mod Tab",
+  "creativetab.asphodel.asphodel_tab": "Asphodel",
 
-  "block.asphodel.example_block": "Example Block",
+  "block.asphodel.willow_branch": "Willow Branch",
 
-  "item.asphodel.fog_berries": "Fog Berries"
+  "item.asphodel.fog_berries": "Fog Berries",
+  "item.asphodel.pale_willow_planks": "Pale Willow Planks"
+
+
 }

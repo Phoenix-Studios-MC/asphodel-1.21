@@ -1,0 +1,19 @@
+// 1.21.1	2025-05-24T11:14:26.931286	Tags for minecraft:block mod id asphodel
+9cf45b98a3535ff315ee22376c828660215697f7 data/minecraft/tags/block/fence_gates.json
+e2ab5873e4c430890cfb490e5c29884a31613f73 data/minecraft/tags/block/leaves.json
+6ee5fdadafe240e634ceccfd3dc309d08ce5ddad data/minecraft/tags/block/logs.json
+e3c5154fcf54d0e3e8034afef543505ff2c445b3 data/minecraft/tags/block/mineable/axe.json
+01bb34fb0a3d28448207968d467e7badeb7ca374 data/minecraft/tags/block/mineable/hoe.json
+1433eb0e5a22b1db0d48cf8c862b398363a26a2c data/minecraft/tags/block/mineable/pickaxe.json
+54106e92aed2df8f8444c2b9167bf1d70707cb40 data/minecraft/tags/block/planks.json
+35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/signs.json
+4f46d1fafbf7d879f697a654afa89cb8cde68b2a data/minecraft/tags/block/slabs.json
+73c53fbb91bb0d2dffaa84fff1af2957a8591fa5 data/minecraft/tags/block/stairs.json
+aeb7aaadebde3c6355b64005caafb3cac0cbb57b data/minecraft/tags/block/walls.json
+adbfd09cf55898070a1c8a652c7cc97fcf107c5b data/minecraft/tags/block/wooden_buttons.json
+38b752964aef47ccc94e178d313bef7045c63cb4 data/minecraft/tags/block/wooden_doors.json
+441b15e28db43f6c7399cb1e819f375db69edff9 data/minecraft/tags/block/wooden_fences.json
+0ad2c5d943110dc739496a0d7ba6cfb27f02299b data/minecraft/tags/block/wooden_pressure_plates.json
+c295d96a47f33dbeeceef6e595698f8e6d47bdef data/minecraft/tags/block/wooden_slabs.json
+d56d8acac4264429059c92c428c4f1e52c006284 data/minecraft/tags/block/wooden_stairs.json
+957e576d053ffdd29c699a33ecca9ef3607c87f3 data/minecraft/tags/block/wooden_trapdoors.json

@@ -1,0 +1,10 @@
+{
+  "values": [
+    "asphodel:resin_clump",
+    "asphodel:resin_block",
+    "asphodel:resin_bricks",
+    "asphodel:resin_brick_stairs",
+    "asphodel:resin_brick_slab",
+    "asphodel:resin_brick_wall"
+  ]
+}

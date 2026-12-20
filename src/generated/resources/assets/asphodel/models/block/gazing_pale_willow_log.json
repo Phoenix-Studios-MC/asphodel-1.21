@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "asphodel:block/gazing_pale_willow_log_top",
+    "side": "asphodel:block/gazing_pale_willow_log"
+  }
+}

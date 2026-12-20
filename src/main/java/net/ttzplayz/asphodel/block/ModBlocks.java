@@ -1,16 +1,23 @@
 package net.ttzplayz.asphodel.block;
 
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.WoodType;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.ttzplayz.asphodel.Asphodel;
+import net.ttzplayz.asphodel.block.custom.ModFlammableRotatedPillarBlock;
+import net.ttzplayz.asphodel.block.custom.WillowBranchBlock;
 import net.ttzplayz.asphodel.item.ModItems;
+import net.ttzplayz.asphodel.worldgen.tree.ModTreeGrowers;
 
 import java.util.function.Supplier;
 
@@ -25,38 +32,94 @@ public class ModBlocks {
             () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.MOSS)));
 
     public static final DeferredBlock<Block> PALE_MOSS_CARPET = registerBlock("pale_moss_carpet",
-            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.MOSS_CARPET)));
+            () -> new CarpetBlock(BlockBehaviour.Properties.of().sound(SoundType.MOSS_CARPET)));
 
     // PALE WILLOW BLOCKS
 
     public static final DeferredBlock<Block> PALE_WILLOW_LOG = registerBlock("pale_willow_log",
-            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.WOOD)));
+            () -> new ModFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)) {
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return false;
+                }
+            });
 
     public static final DeferredBlock<Block> PALE_WILLOW_WOOD = registerBlock("pale_willow_wood",
-            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.WOOD)));
+            () -> new ModFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)){
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return false;
+                }
+            });
 
     public static final DeferredBlock<Block> STRIPPED_PALE_WILLOW_LOG = registerBlock("stripped_pale_willow_log",
-            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.WOOD)));
+            () -> new ModFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_OAK_LOG)) {
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return false;
+                }
+            });
 
     public static final DeferredBlock<Block> STRIPPED_PALE_WILLOW_WOOD = registerBlock("stripped_pale_willow_wood",
-            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.WOOD)));
+            () -> new ModFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_OAK_WOOD)) {
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return false;
+                }
+            });
 
     public static final DeferredBlock<Block> PALE_WILLOW_PLANKS = registerBlock("pale_willow_planks",
-            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.WOOD)));
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS)) {
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return false;
+                }
+            });
 
     public static final DeferredBlock<Block> PALE_WILLOW_LEAVES = registerBlock("pale_willow_leaves",
-            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.WOOD)));
+            () -> new LeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)) {
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return false;
+                }
+            });
 
     public static final DeferredBlock<Block> PEERING_PALE_WILLOW_LOG = registerBlock("peering_pale_willow_log",
-            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.WOOD)));
+            () -> new ModFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)) {
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return false;
+                }
+            });
 
     public static final DeferredBlock<Block> GAZING_PALE_WILLOW_LOG = registerBlock("gazing_pale_willow_log",
-            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.WOOD)));
+            () -> new ModFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)) {
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return false;
+                }
+            });
 
     public static final DeferredBlock<Block> WHISPERING_PALE_WILLOW_LOG = registerBlock("whispering_pale_willow_log",
-            () -> new Block(BlockBehaviour.Properties.of().sound(SoundType.WOOD)));
+            () -> new ModFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)) {
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return false;
+                }
+            });
 
-    // PALE WILLOW NON-BLOCKS
+    public static final DeferredBlock<Block> PALE_WILLOW_SAPLING = registerBlock("pale_willow_sapling",
+            () -> new SaplingBlock(ModTreeGrowers.PALE_WILLOW, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)) {
+                @Override
+                public boolean isFlammable(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+                    return false;
+                }
+            });
+
+    public static final DeferredBlock<Block> WILLOW_BRANCH = registerBlock("willow_branch",
+            () -> new WillowBranchBlock(BlockBehaviour.Properties.of().noOcclusion()));
+
+    // PALE WILLOW NON-BLOCKS (BUILDING)
 
     public static final DeferredBlock<StairBlock> PALE_WILLOW_STAIRS = registerBlock("pale_willow_stairs",
             () -> new StairBlock(ModBlocks.PALE_WILLOW_PLANKS.get().defaultBlockState(),

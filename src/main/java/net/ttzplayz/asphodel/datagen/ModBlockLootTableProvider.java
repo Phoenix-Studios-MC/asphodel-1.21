@@ -33,10 +33,13 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.STRIPPED_PALE_WILLOW_LOG.get());
         dropSelf(ModBlocks.STRIPPED_PALE_WILLOW_WOOD.get());
         dropSelf(ModBlocks.PALE_WILLOW_PLANKS.get());
-        dropSelf(ModBlocks.PALE_WILLOW_LEAVES.get());
+        add(ModBlocks.PALE_WILLOW_LEAVES.get(), block ->
+                createLeavesDrops(block, ModBlocks.PALE_WILLOW_SAPLING.get(), NORMAL_LEAVES_SAPLING_CHANCES));
+        //Replace willow sapling with willow branch once added
         dropSelf(ModBlocks.PEERING_PALE_WILLOW_LOG.get());
         dropSelf(ModBlocks.GAZING_PALE_WILLOW_LOG.get());
         dropSelf(ModBlocks.WHISPERING_PALE_WILLOW_LOG.get());
+        dropSelf(ModBlocks.PALE_WILLOW_SAPLING.get());
 
         dropSelf(ModBlocks.PALE_WILLOW_STAIRS.get());
         add(ModBlocks.PALE_WILLOW_SLAB.get(),
@@ -58,6 +61,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.RESIN_BRICK_STAIRS.get());
         dropSelf(ModBlocks.RESIN_BRICK_SLAB.get());
         dropSelf(ModBlocks.RESIN_BRICK_WALL.get());
+
 
     }
 

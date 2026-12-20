@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "pale_willow",
+  "key": {
+    "#": {
+      "item": "asphodel:pale_willow_planks"
+    }
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 2,
+    "id": "asphodel:pale_willow_trapdoor"
+  }
+}

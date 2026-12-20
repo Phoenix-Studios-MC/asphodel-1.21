@@ -18,6 +18,7 @@ public class ModBlockTagProvider extends BlockTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider provider) {
+
         tag(BlockTags.MINEABLE_WITH_AXE)
                 .add(ModBlocks.PALE_WILLOW_LOG.get())
                 .add(ModBlocks.PALE_WILLOW_WOOD.get())
@@ -40,7 +41,6 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.RESIN_CLUMP.get())
                 .add(ModBlocks.RESIN_BLOCK.get())
                 .add(ModBlocks.RESIN_BRICKS.get())
-
                 .add(ModBlocks.RESIN_BRICK_STAIRS.get())
                 .add(ModBlocks.RESIN_BRICK_SLAB.get())
                 .add(ModBlocks.RESIN_BRICK_WALL.get());
@@ -49,6 +49,18 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.PALE_MOSS_BLOCK.get())
                 .add(ModBlocks.PALE_WILLOW_LEAVES.get())
                 .add(ModBlocks.PALE_MOSS_CARPET.get());
+        tag(BlockTags.LOGS)
+                .add(ModBlocks.PALE_WILLOW_LOG.get())
+                .add(ModBlocks.PALE_WILLOW_WOOD.get())
+                .add(ModBlocks.STRIPPED_PALE_WILLOW_LOG.get())
+                .add(ModBlocks.STRIPPED_PALE_WILLOW_WOOD.get())
+                .add(ModBlocks.PEERING_PALE_WILLOW_LOG.get())
+                .add(ModBlocks.GAZING_PALE_WILLOW_LOG.get())
+                .add(ModBlocks.WHISPERING_PALE_WILLOW_LOG.get());
+        tag(BlockTags.PLANKS)
+                .add(ModBlocks.PALE_WILLOW_PLANKS.get());
+        tag(BlockTags.LEAVES)
+                .add(ModBlocks.PALE_WILLOW_LEAVES.get());
 // NON-BLOCKS (PALE WILLOW)
         tag(BlockTags.WOODEN_FENCES)
                 .add(ModBlocks.PALE_WILLOW_FENCE.get())
@@ -68,24 +80,24 @@ public class ModBlockTagProvider extends BlockTagsProvider {
         tag(BlockTags.SIGNS);
         // add sign and hanging sign
 // NON-BLOCKS
-        tag(BlockTags.FENCES)
-                .add(ModBlocks.PALE_WILLOW_FENCE.get());
+//        tag(BlockTags.FENCES)
+//                .add(ModBlocks.PALE_WILLOW_FENCE.get());
         tag(BlockTags.STAIRS)
-                .add(ModBlocks.PALE_WILLOW_STAIRS.get())
+//                .add(ModBlocks.PALE_WILLOW_STAIRS.get())
                 .add(ModBlocks.RESIN_BRICK_STAIRS.get());
         tag(BlockTags.SLABS)
-                .add(ModBlocks.PALE_WILLOW_SLAB.get())
+//                .add(ModBlocks.PALE_WILLOW_SLAB.get())
                 .add(ModBlocks.RESIN_BRICK_SLAB.get());
         tag(BlockTags.WALLS)
                 .add(ModBlocks.RESIN_BRICK_WALL.get());
-        tag(BlockTags.BUTTONS)
-                .add(ModBlocks.PALE_WILLOW_BUTTON.get());
-        tag(BlockTags.TRAPDOORS)
-                .add(ModBlocks.PALE_WILLOW_TRAPDOOR.get());
-        tag(BlockTags.DOORS)
-                .add(ModBlocks.PALE_WILLOW_DOOR.get());
-        tag(BlockTags.PRESSURE_PLATES)
-                .add(ModBlocks.PALE_WILLOW_PRESSURE_PLATE.get());
+//        tag(BlockTags.BUTTONS)
+//                .add(ModBlocks.PALE_WILLOW_BUTTON.get());
+//        tag(BlockTags.TRAPDOORS)
+//                .add(ModBlocks.PALE_WILLOW_TRAPDOOR.get());
+//        tag(BlockTags.DOORS)
+//                .add(ModBlocks.PALE_WILLOW_DOOR.get());
+//        tag(BlockTags.PRESSURE_PLATES)
+//                .add(ModBlocks.PALE_WILLOW_PRESSURE_PLATE.get());
         tag(BlockTags.FENCE_GATES)
                 .add(ModBlocks.PALE_WILLOW_FENCE_GATE.get());
     }

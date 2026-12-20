@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "asphodel:block/pale_willow_wood_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "asphodel:block/pale_willow_wood"
+    },
+    "axis=z": {
+      "model": "asphodel:block/pale_willow_wood_horizontal",
+      "x": 90
+    }
+  }
+}

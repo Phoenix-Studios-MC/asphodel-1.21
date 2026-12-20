@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "asphodel:block/whispering_pale_willow_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "asphodel:block/whispering_pale_willow_log"
+    },
+    "axis=z": {
+      "model": "asphodel:block/whispering_pale_willow_log_horizontal",
+      "x": 90
+    }
+  }
+}

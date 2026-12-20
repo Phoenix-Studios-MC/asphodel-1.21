@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "asphodel:block/pale_willow_planks"
+  }
+}

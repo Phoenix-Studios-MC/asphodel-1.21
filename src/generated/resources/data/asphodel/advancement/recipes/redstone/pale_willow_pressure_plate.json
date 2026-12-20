@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pale_willow_planks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "asphodel:pale_willow_planks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "asphodel:pale_willow_pressure_plate"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_pale_willow_planks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "asphodel:pale_willow_pressure_plate"
+    ]
+  }
+}

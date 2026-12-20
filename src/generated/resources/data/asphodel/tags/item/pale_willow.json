@@ -1,0 +1,21 @@
+{
+  "values": [
+    "asphodel:pale_willow_log",
+    "asphodel:pale_willow_wood",
+    "asphodel:stripped_pale_willow_log",
+    "asphodel:stripped_pale_willow_wood",
+    "asphodel:peering_pale_willow_log",
+    "asphodel:gazing_pale_willow_log",
+    "asphodel:whispering_pale_willow_log",
+    "asphodel:pale_willow_planks",
+    "asphodel:pale_willow_leaves",
+    "asphodel:pale_willow_stairs",
+    "asphodel:pale_willow_slab",
+    "asphodel:pale_willow_button",
+    "asphodel:pale_willow_pressure_plate",
+    "asphodel:pale_willow_fence",
+    "asphodel:pale_willow_fence_gate",
+    "asphodel:pale_willow_door",
+    "asphodel:pale_willow_trapdoor"
+  ]
+}

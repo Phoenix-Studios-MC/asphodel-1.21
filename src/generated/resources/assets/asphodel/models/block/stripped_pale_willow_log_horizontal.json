@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "asphodel:block/stripped_pale_willow_log_top",
+    "side": "asphodel:block/stripped_pale_willow_log"
+  }
+}

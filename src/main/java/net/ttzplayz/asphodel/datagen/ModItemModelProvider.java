@@ -34,6 +34,7 @@ public class ModItemModelProvider extends ItemModelProvider {
 
         basicItem(ModBlocks.PALE_WILLOW_DOOR.asItem());
         basicItem(ModBlocks.RESIN_CLUMP.asItem());
+        saplingItem(ModBlocks.PALE_WILLOW_SAPLING);
     }
 
     public void buttonItem(DeferredBlock<?> block, DeferredBlock<Block> baseBlock) {

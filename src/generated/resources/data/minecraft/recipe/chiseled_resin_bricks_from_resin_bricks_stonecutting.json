@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "asphodel:resin_bricks"
+  },
+  "result": {
+    "count": 1,
+    "id": "asphodel:chiseled_resin_bricks"
+  }
+}

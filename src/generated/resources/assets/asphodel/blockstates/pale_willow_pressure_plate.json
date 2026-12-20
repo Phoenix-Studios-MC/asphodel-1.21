@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "asphodel:block/pale_willow_pressure_plate"
+    },
+    "powered=true": {
+      "model": "asphodel:block/pale_willow_pressure_plate_down"
+    }
+  }
+}

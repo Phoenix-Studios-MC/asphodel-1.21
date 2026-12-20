@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "pale_willow",
+  "ingredients": [
+    {
+      "item": "asphodel:pale_willow_planks"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "asphodel:pale_willow_button"
+  }
+}

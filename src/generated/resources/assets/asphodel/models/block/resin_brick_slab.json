@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "asphodel:block/resin_bricks",
+    "side": "asphodel:block/resin_bricks",
+    "top": "asphodel:block/resin_bricks"
+  }
+}

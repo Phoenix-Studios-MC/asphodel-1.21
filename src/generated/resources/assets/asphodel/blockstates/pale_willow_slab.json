@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "asphodel:block/pale_willow_slab"
+    },
+    "type=double": {
+      "model": "asphodel:block/pale_willow_planks"
+    },
+    "type=top": {
+      "model": "asphodel:block/pale_willow_slab_top"
+    }
+  }
+}

@@ -4,6 +4,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.neoforged.neoforge.client.model.generators.BlockStateProvider;
 import net.neoforged.neoforge.client.model.generators.ModelFile;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
@@ -20,16 +21,9 @@ public class ModBlockStateProvider extends BlockStateProvider {
     protected void registerStatesAndModels() {
         // For copying: blockWithItem(ModBlocks.X());
         blockWithItem(ModBlocks.PALE_MOSS_BLOCK);
-        blockWithItem(ModBlocks.PALE_MOSS_CARPET);
-        blockWithItem(ModBlocks.PALE_WILLOW_LOG);
-        blockWithItem(ModBlocks.PALE_WILLOW_WOOD);
-        blockWithItem(ModBlocks.STRIPPED_PALE_WILLOW_LOG);
-        blockWithItem(ModBlocks.STRIPPED_PALE_WILLOW_WOOD);
+        blockItem(ModBlocks.PALE_MOSS_CARPET);
+
         blockWithItem(ModBlocks.PALE_WILLOW_PLANKS);
-        blockWithItem(ModBlocks.PALE_WILLOW_LEAVES);
-        blockWithItem(ModBlocks.PEERING_PALE_WILLOW_LOG);
-        blockWithItem(ModBlocks.GAZING_PALE_WILLOW_LOG);
-        blockWithItem(ModBlocks.WHISPERING_PALE_WILLOW_LOG);
 
         stairsBlock(ModBlocks.PALE_WILLOW_STAIRS.get(), blockTexture(ModBlocks.PALE_WILLOW_PLANKS.get()));
         slabBlock(ModBlocks.PALE_WILLOW_SLAB.get(), blockTexture(ModBlocks.PALE_WILLOW_PLANKS.get()), blockTexture(ModBlocks.PALE_WILLOW_PLANKS.get()));
@@ -61,6 +55,29 @@ public class ModBlockStateProvider extends BlockStateProvider {
 
         blockItem(ModBlocks.RESIN_BRICK_STAIRS);
         blockItem(ModBlocks.RESIN_BRICK_SLAB);
+
+        logBlock(((RotatedPillarBlock) ModBlocks.PALE_WILLOW_LOG.get()));
+        axisBlock(((RotatedPillarBlock) ModBlocks.PALE_WILLOW_WOOD.get()), blockTexture(ModBlocks.PALE_WILLOW_LOG.get()), blockTexture(ModBlocks.PALE_WILLOW_LOG.get()));
+        logBlock(((RotatedPillarBlock) ModBlocks.STRIPPED_PALE_WILLOW_LOG.get()));
+        axisBlock(((RotatedPillarBlock) ModBlocks.STRIPPED_PALE_WILLOW_WOOD.get()), blockTexture(ModBlocks.STRIPPED_PALE_WILLOW_LOG.get()), blockTexture(ModBlocks.STRIPPED_PALE_WILLOW_LOG.get()));
+
+        logBlock(((RotatedPillarBlock) ModBlocks.PEERING_PALE_WILLOW_LOG.get()));
+        logBlock(((RotatedPillarBlock) ModBlocks.GAZING_PALE_WILLOW_LOG.get()));
+        logBlock(((RotatedPillarBlock) ModBlocks.WHISPERING_PALE_WILLOW_LOG.get()));
+
+        blockItem(ModBlocks.PALE_WILLOW_LOG);
+        blockItem(ModBlocks.PALE_WILLOW_WOOD);
+        blockItem(ModBlocks.STRIPPED_PALE_WILLOW_LOG);
+        blockItem(ModBlocks.STRIPPED_PALE_WILLOW_WOOD);
+        blockItem(ModBlocks.PEERING_PALE_WILLOW_LOG);
+        blockItem(ModBlocks.GAZING_PALE_WILLOW_LOG);
+        blockItem(ModBlocks.WHISPERING_PALE_WILLOW_LOG);
+
+        leavesBlock(ModBlocks.PALE_WILLOW_LEAVES);
+//        logBlock(((RotatedPillarBlock) ModBlocks.PEERING_PALE_WILLOW_LOG.get()));
+//        logBlock(((RotatedPillarBlock) ModBlocks.GAZING_PALE_WILLOW_LOG.get()));
+//        logBlock(((RotatedPillarBlock) ModBlocks.WHISPERING_PALE_WILLOW_LOG.get()));
+        saplingBlock(ModBlocks.PALE_WILLOW_SAPLING);
     }
 
     private void blockWithItem(DeferredBlock<?> deferredBlock) {
@@ -80,7 +97,6 @@ public class ModBlockStateProvider extends BlockStateProvider {
                 models().singleTexture(BuiltInRegistries.BLOCK.getKey(blockRegistryObject.get()).getPath(), ResourceLocation.parse("minecraft:block/leaves"),
                         "all", blockTexture(blockRegistryObject.get())).renderType("cutout"));
     }
-
 
 
     private void saplingBlock(DeferredBlock<Block> blockRegistryObject) {

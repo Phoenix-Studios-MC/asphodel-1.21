@@ -1,6 +1,7 @@
 package net.ttzplayz.asphodel;
 
 import net.ttzplayz.asphodel.block.ModBlocks;
+import net.ttzplayz.asphodel.item.ModCreativeModeTabs;
 import net.ttzplayz.asphodel.item.ModItems;
 import org.slf4j.Logger;
 
@@ -39,6 +40,7 @@ public class Asphodel {
 
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
+        ModCreativeModeTabs.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
